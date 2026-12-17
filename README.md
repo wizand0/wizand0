@@ -33,6 +33,10 @@ I have a passion for traveling 🌍, as I love exploring new places and experien
 Here are some of the projects I've worked on to enhance my skills:  
 Вот несколько проектов, над которыми я работал для улучшения своих навыков:
 
+• 🎥 AutoCam Recorder (https://github.com/wizand0/AutoCamRecorder): A background Android video recorder 
+  with scheduled recording, segment splitting, and storage in Movies/AutoCamRecorder (visible in the gallery) 
+  or a custom folder. Checks free space while recording and stops safely before the file system fills up.
+
 • 👥 SafeOrbit (https://github.com/wizand0/SafeOrbit): SafeOrbit is a Kotlin-based Android application 
   that allows two smartphones to securely connect and interact in real time using Firebase as the backend.
   The app is designed for private tracking and remote monitoring between trusted users — one device acts 
