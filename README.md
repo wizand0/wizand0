@@ -48,14 +48,12 @@ Here are some of the projects I've worked on to enhance my skills:
 • 🔑 Password Manager: NewPasswordManager (https://github.com/wizand0/NewPasswordManager)  
   A secure password manager app with biometric authentication and encryption.  
 
-• ✅ Task Tracker: SimpleTaskTracker (https://github.com/wizand0/SimpleTaskTracker)  
-  A simple task management app to track daily tasks and goals.  
+• 📹 CamWall (https://github.com/wizand0/CamWall): An Android app for monitoring RTSP IP cameras with a 
+  video wall preview, live view, and scheduled background snapshots via WorkManager. 
 
-• 💬 Messenger App: WizMessenger (https://github.com/wizand0/WizMessenger)  
-  A basic messaging app for learning chat functionalities.  
+• 🧪 FermentTracker (https://github.com/wizand0/FermentTracker): An Android app for managing and tracking 
+  fermentation processes — batches, stages, photos, QR codes for batch details, and data export.
 
-• 🎥 Movies App: MoviesApp (https://github.com/wizand0/MoviesApp)  
-  An educational app for exploring popular movies and their details.  
 
   My apps in Rustore: ([Rustore](https://www.rustore.ru/catalog/developer/3imqip))
 
